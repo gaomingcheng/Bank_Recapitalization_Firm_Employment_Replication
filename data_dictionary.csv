@@ -1,0 +1,36 @@
+variable,label,definition
+labor,Log employment,Natural log of year-end employees
+debt,City exposure,Indicator from first recorded exposure
+growth,Net growth,Adjacent-year change in log employment
+positive,Positive part,Positive part of net log growth
+contraction,Negative magnitude,Magnitude of negative net log growth
+borrow,Borrowing,Short- and long-term loans / assets
+cost,Interest cost,Interest expense / current liabilities
+lncash,Cash payroll,Log cash paid to and for employees
+pay_per_worker,Cash per employee,Log cash payroll less log year-end employment
+credit,Trade credit,Notes and accounts payable / assets
+sales,Sales,Operating revenue / assets
+invest,Investment,Cash spent on long-lived assets / assets
+lndebt,Bond intensity,Archived log cumulative city support
+size,Size,Log total assets
+lev,Leverage,Liabilities / assets
+grow,Sales growth,Operating-revenue growth
+roa,Profitability,Net income / average assets
+liquid,Liquidity,Current assets / total assets
+wage,Wage,Log source labor pay per worker
+top1,Ownership,Largest shareholder’s stake
+lnpgdp,Log GDP per capita,Baseline city log GDP per capita
+ld,Loan–deposit ratio,Baseline city banking ratio
+loanr,Financial depth,Baseline city financial development measure
+indu3,Service share,Baseline city tertiary-industry share
+CAR,Capital adequacy ratio,Bank regulatory capital ratio as reported
+log_loans,Bank loan balances,Log bank loan balance
+LDR,Bank loan–deposit ratio,Bank loan-to-deposit ratio as reported
+NPL,Nonperforming loan ratio,Bank nonperforming loan ratio as reported
+expands,Net expansion,Indicator for positive adjacent employment growth
+shrinks,Net contraction,Indicator for negative adjacent employment growth
+lowliq,Low-liquidity group,Through-2019 current-asset share at or below the firm median
+highcost,High financial-cost group,Through-2019 financial-expense ratio above the firm median
+small,Small-asset group,Through-2019 average log assets at or below the firm median
+city_debt,City commercial bank exposure,City exposure indicator for city commercial banks
+rural_debt,Rural commercial bank exposure,City exposure indicator for rural commercial banks

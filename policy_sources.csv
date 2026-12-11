@@ -1,0 +1,6 @@
+variable,policy,document_number,time_indicator,eligibility_coding,official_url
+vat18,2018 VAT refund,Cai Shui [2018] No. 70,2018 onward,C26 C27 C28 C30 C33 C34 C35 C36 C37 C38 C39 C40 I64 I65 M73 M74 M75 N77,https://www.mof.gov.cn/zcsjtsgb/gfxwj/201806/t20180627_3583593.htm
+depr19,2019 depreciation,MOF/STA Announcement 2019 No. 66,2019 onward,C,https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202306/content.html
+social19,2019 employer pension-rate reduction,Guo Ban Fa [2019] No. 13,2019 onward,"Reference jurisdictions: Guangdong, Zhejiang and Xiamen (source policy coding)",https://fgk.chinatax.gov.cn/zcfgk/c102440/c5194865/content.html
+vat22,2022 VAT sector extension,MOF/STA Announcements 2022 Nos. 14 and 21,2022,A C D F G H M O P Q R I65 N77,https://www.chinatax.gov.cn/chinatax/c102174/c5178888/content.html
+deferral22,2022 first-wave social insurance deferral,Ren She Ting Fa [2022] No. 16,2022,F52 G53 G54 G55 G56 H62,https://shanghai.chinatax.gov.cn/tax/zcfw/zcfgk/sbf/202205/t462690.html

@@ -1,0 +1,2382 @@
+{
+  "engine": "external",
+  "specs": [
+    {
+      "id": "main",
+      "kind": "main",
+      "outcome": "labor",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'main', 'outcome': 'labor', 'type': 'att', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "att_policy",
+      "kind": "robustness",
+      "outcome": "labor",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1",
+        "vat18",
+        "depr19",
+        "social19",
+        "deferral22",
+        "vat22"
+      ],
+      "rationale": "{'id': 'att_policy', 'outcome': 'labor', 'type': 'att', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt', 'policy': ['vat18', 'depr19', 'social19', 'deferral22', 'vat22']}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "att_2019",
+      "kind": "robustness",
+      "outcome": "labor",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'att_2019', 'outcome': 'labor', 'type': 'att', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt', 'base': 2019}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "att_early",
+      "kind": "robustness",
+      "outcome": "labor",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'att_early', 'outcome': 'labor', 'type': 'att', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt', 'g': 2021}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "att_later",
+      "kind": "robustness",
+      "outcome": "labor",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'att_later', 'outcome': 'labor', 'type': 'att', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt', 'g': 'later'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "att_overlap",
+      "kind": "robustness",
+      "outcome": "labor",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'att_overlap', 'outcome': 'labor', 'type': 'att', 'sample': 'overlap', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "att_notyet",
+      "kind": "robustness",
+      "outcome": "labor",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'att_notyet', 'outcome': 'labor', 'type': 'att', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt', 'comparison': 'notyet'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "att_anticipation",
+      "kind": "robustness",
+      "outcome": "labor",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'att_anticipation', 'outcome': 'labor', 'type': 'att', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt', 'g': 2021, 'base': 2019, 'period': 'anticipation'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "fe",
+      "kind": "robustness",
+      "outcome": "labor",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'fe', 'outcome': 'labor', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "fe_original",
+      "kind": "robustness",
+      "outcome": "labor",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "size",
+        "lev",
+        "grow",
+        "roa",
+        "liquid",
+        "wage",
+        "top1"
+      ],
+      "rationale": "{'id': 'fe_original', 'outcome': 'labor', 'type': 'fe', 'sample': 'full', 'factors': 'current', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "fe_overlap",
+      "kind": "robustness",
+      "outcome": "labor",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'fe_overlap', 'outcome': 'labor', 'type': 'fe', 'sample': 'overlap', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "fe_industry",
+      "kind": "robustness",
+      "outcome": "labor",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'fe_industry', 'outcome': 'labor', 'type': 'fe', 'sample': 'full', 'factors': 'industry', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "fe_nometro",
+      "kind": "robustness",
+      "outcome": "labor",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'fe_nometro', 'outcome': 'labor', 'type': 'fe', 'sample': 'nometro', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "fe_exclude20",
+      "kind": "robustness",
+      "outcome": "labor",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'fe_exclude20', 'outcome': 'labor', 'type': 'fe', 'sample': 'no2020', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "fe_exclude22",
+      "kind": "robustness",
+      "outcome": "labor",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'fe_exclude22', 'outcome': 'labor', 'type': 'fe', 'sample': 'no2022', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "fe_oldpolicy",
+      "kind": "robustness",
+      "outcome": "labor",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'fe_oldpolicy', 'outcome': 'labor', 'type': 'fe', 'sample': 'full', 'factors': 'oldpolicy', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "fe_concurrent",
+      "kind": "robustness",
+      "outcome": "labor",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'fe_concurrent', 'outcome': 'labor', 'type': 'fe', 'sample': 'full', 'factors': 'concurrent', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "fe_indconcurrent",
+      "kind": "robustness",
+      "outcome": "labor",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'fe_indconcurrent', 'outcome': 'labor', 'type': 'fe', 'sample': 'full', 'factors': 'indconcurrent', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "fe_vat18",
+      "kind": "robustness",
+      "outcome": "labor",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1",
+        "vat18"
+      ],
+      "rationale": "{'id': 'fe_vat18', 'outcome': 'labor', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt', 'policy': ['vat18']}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "fe_depr19",
+      "kind": "robustness",
+      "outcome": "labor",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1",
+        "depr19"
+      ],
+      "rationale": "{'id': 'fe_depr19', 'outcome': 'labor', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt', 'policy': ['depr19']}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "fe_social19",
+      "kind": "robustness",
+      "outcome": "labor",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1",
+        "social19"
+      ],
+      "rationale": "{'id': 'fe_social19', 'outcome': 'labor', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt', 'policy': ['social19']}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "fe_deferral22",
+      "kind": "robustness",
+      "outcome": "labor",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1",
+        "deferral22"
+      ],
+      "rationale": "{'id': 'fe_deferral22', 'outcome': 'labor', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt', 'policy': ['deferral22']}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "fe_vat22",
+      "kind": "robustness",
+      "outcome": "labor",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1",
+        "vat22"
+      ],
+      "rationale": "{'id': 'fe_vat22', 'outcome': 'labor', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt', 'policy': ['vat22']}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "intensity",
+      "kind": "robustness",
+      "outcome": "labor",
+      "term": "lndebt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'intensity', 'outcome': 'labor', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'lndebt', 'target': 'lndebt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "anticipation",
+      "kind": "robustness",
+      "outcome": "labor",
+      "term": "advance",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'anticipation', 'outcome': 'labor', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt advance', 'target': 'advance'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "bank_car",
+      "kind": "mechanism",
+      "outcome": "CAR",
+      "term": "debt",
+      "controls": [
+        "DAR",
+        "ROA",
+        "NPL",
+        "NIIR",
+        "ATR"
+      ],
+      "rationale": "{'id': 'bank_car', 'outcome': 'CAR', 'type': 'fe', 'sample': 'bank', 'factors': 'bank', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "bank0_car",
+      "kind": "mechanism",
+      "outcome": "CAR",
+      "term": "debt",
+      "controls": [],
+      "rationale": "{'id': 'bank0_car', 'outcome': 'CAR', 'type': 'fe', 'sample': 'bank', 'factors': 'plain', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "bank_log_loans",
+      "kind": "mechanism",
+      "outcome": "log_loans",
+      "term": "debt",
+      "controls": [
+        "DAR",
+        "ROA",
+        "NPL",
+        "NIIR",
+        "ATR"
+      ],
+      "rationale": "{'id': 'bank_log_loans', 'outcome': 'log_loans', 'type': 'fe', 'sample': 'bank', 'factors': 'bank', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "bank0_log_loans",
+      "kind": "mechanism",
+      "outcome": "log_loans",
+      "term": "debt",
+      "controls": [],
+      "rationale": "{'id': 'bank0_log_loans', 'outcome': 'log_loans', 'type': 'fe', 'sample': 'bank', 'factors': 'plain', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "bank_ldr",
+      "kind": "mechanism",
+      "outcome": "LDR",
+      "term": "debt",
+      "controls": [
+        "DAR",
+        "ROA",
+        "NPL",
+        "NIIR",
+        "ATR"
+      ],
+      "rationale": "{'id': 'bank_ldr', 'outcome': 'LDR', 'type': 'fe', 'sample': 'bank', 'factors': 'bank', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "bank0_ldr",
+      "kind": "mechanism",
+      "outcome": "LDR",
+      "term": "debt",
+      "controls": [],
+      "rationale": "{'id': 'bank0_ldr', 'outcome': 'LDR', 'type': 'fe', 'sample': 'bank', 'factors': 'plain', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "bank_npl",
+      "kind": "mechanism",
+      "outcome": "NPL",
+      "term": "debt",
+      "controls": [
+        "DAR",
+        "ROA",
+        "NIIR",
+        "ATR"
+      ],
+      "rationale": "{'id': 'bank_npl', 'outcome': 'NPL', 'type': 'fe', 'sample': 'bank', 'factors': 'bank', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "bank0_npl",
+      "kind": "mechanism",
+      "outcome": "NPL",
+      "term": "debt",
+      "controls": [],
+      "rationale": "{'id': 'bank0_npl', 'outcome': 'NPL', 'type': 'fe', 'sample': 'bank', 'factors': 'plain', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "firm_borrow",
+      "kind": "mechanism",
+      "outcome": "borrow",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'firm_borrow', 'outcome': 'borrow', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "att_borrow",
+      "kind": "robustness",
+      "outcome": "borrow",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'att_borrow', 'outcome': 'borrow', 'type': 'att', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "firm_cost",
+      "kind": "mechanism",
+      "outcome": "cost",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'firm_cost', 'outcome': 'cost', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "att_cost",
+      "kind": "robustness",
+      "outcome": "cost",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'att_cost', 'outcome': 'cost', 'type': 'att', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "firm_lncash",
+      "kind": "mechanism",
+      "outcome": "lncash",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'firm_lncash', 'outcome': 'lncash', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "att_lncash",
+      "kind": "robustness",
+      "outcome": "lncash",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'att_lncash', 'outcome': 'lncash', 'type': 'att', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "firm_pay_per_worker",
+      "kind": "mechanism",
+      "outcome": "pay_per_worker",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'firm_pay_per_worker', 'outcome': 'pay_per_worker', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "att_pay_per_worker",
+      "kind": "robustness",
+      "outcome": "pay_per_worker",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'att_pay_per_worker', 'outcome': 'pay_per_worker', 'type': 'att', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "firm_credit",
+      "kind": "mechanism",
+      "outcome": "credit",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'firm_credit', 'outcome': 'credit', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "att_credit",
+      "kind": "robustness",
+      "outcome": "credit",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'att_credit', 'outcome': 'credit', 'type': 'att', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "firm_sales",
+      "kind": "mechanism",
+      "outcome": "sales",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'firm_sales', 'outcome': 'sales', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "att_sales",
+      "kind": "robustness",
+      "outcome": "sales",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'att_sales', 'outcome': 'sales', 'type': 'att', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "firm_invest",
+      "kind": "mechanism",
+      "outcome": "invest",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'firm_invest', 'outcome': 'invest', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "att_invest",
+      "kind": "robustness",
+      "outcome": "invest",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'att_invest', 'outcome': 'invest', 'type': 'att', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "het_labor_lowliq_ref",
+      "kind": "heterogeneity",
+      "outcome": "labor",
+      "term": "ref",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'het_labor_lowliq_ref', 'outcome': 'labor', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'ref', 'split': 'lowliq'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "het_labor_lowliq_group",
+      "kind": "heterogeneity",
+      "outcome": "labor",
+      "term": "group",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'het_labor_lowliq_group', 'outcome': 'labor', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'group', 'split': 'lowliq'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "het_labor_lowliq_diff",
+      "kind": "heterogeneity",
+      "outcome": "labor",
+      "term": "diff",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'het_labor_lowliq_diff', 'outcome': 'labor', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'diff', 'split': 'lowliq'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "het_contraction_lowliq_ref",
+      "kind": "heterogeneity",
+      "outcome": "contraction",
+      "term": "ref",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'het_contraction_lowliq_ref', 'outcome': 'contraction', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'ref', 'split': 'lowliq'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "het_contraction_lowliq_group",
+      "kind": "heterogeneity",
+      "outcome": "contraction",
+      "term": "group",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'het_contraction_lowliq_group', 'outcome': 'contraction', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'group', 'split': 'lowliq'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "het_contraction_lowliq_diff",
+      "kind": "heterogeneity",
+      "outcome": "contraction",
+      "term": "diff",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'het_contraction_lowliq_diff', 'outcome': 'contraction', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'diff', 'split': 'lowliq'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "het_labor_highcost_ref",
+      "kind": "heterogeneity",
+      "outcome": "labor",
+      "term": "ref",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'het_labor_highcost_ref', 'outcome': 'labor', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'ref', 'split': 'highcost'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "het_labor_highcost_group",
+      "kind": "heterogeneity",
+      "outcome": "labor",
+      "term": "group",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'het_labor_highcost_group', 'outcome': 'labor', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'group', 'split': 'highcost'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "het_labor_highcost_diff",
+      "kind": "heterogeneity",
+      "outcome": "labor",
+      "term": "diff",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'het_labor_highcost_diff', 'outcome': 'labor', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'diff', 'split': 'highcost'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "het_contraction_highcost_ref",
+      "kind": "heterogeneity",
+      "outcome": "contraction",
+      "term": "ref",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'het_contraction_highcost_ref', 'outcome': 'contraction', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'ref', 'split': 'highcost'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "het_contraction_highcost_group",
+      "kind": "heterogeneity",
+      "outcome": "contraction",
+      "term": "group",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'het_contraction_highcost_group', 'outcome': 'contraction', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'group', 'split': 'highcost'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "het_contraction_highcost_diff",
+      "kind": "heterogeneity",
+      "outcome": "contraction",
+      "term": "diff",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'het_contraction_highcost_diff', 'outcome': 'contraction', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'diff', 'split': 'highcost'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "het_labor_small_ref",
+      "kind": "heterogeneity",
+      "outcome": "labor",
+      "term": "ref",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'het_labor_small_ref', 'outcome': 'labor', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'ref', 'split': 'small'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "het_labor_small_group",
+      "kind": "heterogeneity",
+      "outcome": "labor",
+      "term": "group",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'het_labor_small_group', 'outcome': 'labor', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'group', 'split': 'small'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "het_labor_small_diff",
+      "kind": "heterogeneity",
+      "outcome": "labor",
+      "term": "diff",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'het_labor_small_diff', 'outcome': 'labor', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'diff', 'split': 'small'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "het_contraction_small_ref",
+      "kind": "heterogeneity",
+      "outcome": "contraction",
+      "term": "ref",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'het_contraction_small_ref', 'outcome': 'contraction', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'ref', 'split': 'small'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "het_contraction_small_group",
+      "kind": "heterogeneity",
+      "outcome": "contraction",
+      "term": "group",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'het_contraction_small_group', 'outcome': 'contraction', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'group', 'split': 'small'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "het_contraction_small_diff",
+      "kind": "heterogeneity",
+      "outcome": "contraction",
+      "term": "diff",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'het_contraction_small_diff', 'outcome': 'contraction', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'diff', 'split': 'small'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "net_growth",
+      "kind": "robustness",
+      "outcome": "growth",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'net_growth', 'outcome': 'growth', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "later_growth",
+      "kind": "robustness",
+      "outcome": "growth",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'later_growth', 'outcome': 'growth', 'type': 'fe', 'sample': 'later', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "att_net_growth",
+      "kind": "robustness",
+      "outcome": "growth",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'att_net_growth', 'outcome': 'growth', 'type': 'att', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "net_positive",
+      "kind": "robustness",
+      "outcome": "positive",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'net_positive', 'outcome': 'positive', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "later_positive",
+      "kind": "robustness",
+      "outcome": "positive",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'later_positive', 'outcome': 'positive', 'type': 'fe', 'sample': 'later', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "att_net_positive",
+      "kind": "robustness",
+      "outcome": "positive",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'att_net_positive', 'outcome': 'positive', 'type': 'att', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "net_contraction",
+      "kind": "robustness",
+      "outcome": "contraction",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'net_contraction', 'outcome': 'contraction', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "later_contraction",
+      "kind": "robustness",
+      "outcome": "contraction",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'later_contraction', 'outcome': 'contraction', 'type': 'fe', 'sample': 'later', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "att_net_contraction",
+      "kind": "robustness",
+      "outcome": "contraction",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'att_net_contraction', 'outcome': 'contraction', 'type': 'att', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "net_expands",
+      "kind": "robustness",
+      "outcome": "expands",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'net_expands', 'outcome': 'expands', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "later_expands",
+      "kind": "robustness",
+      "outcome": "expands",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'later_expands', 'outcome': 'expands', 'type': 'fe', 'sample': 'later', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "net_shrinks",
+      "kind": "robustness",
+      "outcome": "shrinks",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'net_shrinks', 'outcome': 'shrinks', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "later_shrinks",
+      "kind": "robustness",
+      "outcome": "shrinks",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'later_shrinks', 'outcome': 'shrinks', 'type': 'fe', 'sample': 'later', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "edu_h_labor",
+      "kind": "robustness",
+      "outcome": "h_labor",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'edu_h_labor', 'outcome': 'h_labor', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "edu_m_labor",
+      "kind": "robustness",
+      "outcome": "m_labor",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'edu_m_labor', 'outcome': 'm_labor', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "edu_l_labor",
+      "kind": "robustness",
+      "outcome": "l_labor",
+      "term": "debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'edu_l_labor', 'outcome': 'l_labor', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'debt', 'target': 'debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "type_city_debt",
+      "kind": "heterogeneity",
+      "outcome": "labor",
+      "term": "city_debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'type_city_debt', 'outcome': 'labor', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'city_debt rural_debt', 'target': 'city_debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "type_rural_debt",
+      "kind": "heterogeneity",
+      "outcome": "labor",
+      "term": "rural_debt",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'type_rural_debt', 'outcome': 'labor', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'city_debt rural_debt', 'target': 'rural_debt'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "type_bankdiff",
+      "kind": "heterogeneity",
+      "outcome": "labor",
+      "term": "bankdiff",
+      "controls": [
+        "lnpgdp",
+        "ld",
+        "loanr",
+        "indu3",
+        "pre_size",
+        "pre_lev",
+        "pre_grow",
+        "pre_roa",
+        "pre_liquid",
+        "pre_wage",
+        "pre_top1"
+      ],
+      "rationale": "{'id': 'type_bankdiff', 'outcome': 'labor', 'type': 'fe', 'sample': 'full', 'factors': 'base', 'terms': 'city_debt rural_debt', 'target': 'bankdiff'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_ols_lngdp",
+      "kind": "robustness",
+      "outcome": "lngdp",
+      "term": "lngdp",
+      "controls": [
+        "lnpgdp",
+        "rate",
+        "self",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu2",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_ols_lngdp', 'outcome': 'lngdp', 'type': 'allocation', 'sample': 'allocation', 'factors': 'ols', 'terms': 'debt', 'target': 'lngdp'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_logit_lngdp",
+      "kind": "robustness",
+      "outcome": "lngdp",
+      "term": "lngdp",
+      "controls": [
+        "lnpgdp",
+        "rate",
+        "self",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu2",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_logit_lngdp', 'outcome': 'lngdp', 'type': 'allocation', 'sample': 'allocation', 'factors': 'logit', 'terms': 'debt', 'target': 'lngdp'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_raw_lngdp",
+      "kind": "robustness",
+      "outcome": "lngdp",
+      "term": "lngdp",
+      "controls": [
+        "lnpgdp",
+        "rate",
+        "self",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu2",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_raw_lngdp', 'outcome': 'lngdp', 'type': 'allocation', 'sample': 'allocation', 'factors': 'raw', 'terms': 'debt', 'target': 'lngdp'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_adj_lngdp",
+      "kind": "robustness",
+      "outcome": "lngdp",
+      "term": "lngdp",
+      "controls": [
+        "lnpgdp",
+        "rate",
+        "self",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu2",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_adj_lngdp', 'outcome': 'lngdp', 'type': 'allocation', 'sample': 'allocation', 'factors': 'adjusted', 'terms': 'debt', 'target': 'lngdp'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_ols_lnpgdp",
+      "kind": "robustness",
+      "outcome": "lnpgdp",
+      "term": "lnpgdp",
+      "controls": [
+        "lngdp",
+        "rate",
+        "self",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu2",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_ols_lnpgdp', 'outcome': 'lnpgdp', 'type': 'allocation', 'sample': 'allocation', 'factors': 'ols', 'terms': 'debt', 'target': 'lnpgdp'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_logit_lnpgdp",
+      "kind": "robustness",
+      "outcome": "lnpgdp",
+      "term": "lnpgdp",
+      "controls": [
+        "lngdp",
+        "rate",
+        "self",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu2",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_logit_lnpgdp', 'outcome': 'lnpgdp', 'type': 'allocation', 'sample': 'allocation', 'factors': 'logit', 'terms': 'debt', 'target': 'lnpgdp'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_raw_lnpgdp",
+      "kind": "robustness",
+      "outcome": "lnpgdp",
+      "term": "lnpgdp",
+      "controls": [
+        "lngdp",
+        "rate",
+        "self",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu2",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_raw_lnpgdp', 'outcome': 'lnpgdp', 'type': 'allocation', 'sample': 'allocation', 'factors': 'raw', 'terms': 'debt', 'target': 'lnpgdp'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_ols_rate",
+      "kind": "robustness",
+      "outcome": "rate",
+      "term": "rate",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "self",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu2",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_ols_rate', 'outcome': 'rate', 'type': 'allocation', 'sample': 'allocation', 'factors': 'ols', 'terms': 'debt', 'target': 'rate'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_logit_rate",
+      "kind": "robustness",
+      "outcome": "rate",
+      "term": "rate",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "self",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu2",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_logit_rate', 'outcome': 'rate', 'type': 'allocation', 'sample': 'allocation', 'factors': 'logit', 'terms': 'debt', 'target': 'rate'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_raw_rate",
+      "kind": "robustness",
+      "outcome": "rate",
+      "term": "rate",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "self",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu2",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_raw_rate', 'outcome': 'rate', 'type': 'allocation', 'sample': 'allocation', 'factors': 'raw', 'terms': 'debt', 'target': 'rate'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_adj_rate",
+      "kind": "robustness",
+      "outcome": "rate",
+      "term": "rate",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "self",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu2",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_adj_rate', 'outcome': 'rate', 'type': 'allocation', 'sample': 'allocation', 'factors': 'adjusted', 'terms': 'debt', 'target': 'rate'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_ols_self",
+      "kind": "robustness",
+      "outcome": "self",
+      "term": "self",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu2",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_ols_self', 'outcome': 'self', 'type': 'allocation', 'sample': 'allocation', 'factors': 'ols', 'terms': 'debt', 'target': 'self'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_logit_self",
+      "kind": "robustness",
+      "outcome": "self",
+      "term": "self",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu2",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_logit_self', 'outcome': 'self', 'type': 'allocation', 'sample': 'allocation', 'factors': 'logit', 'terms': 'debt', 'target': 'self'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_raw_self",
+      "kind": "robustness",
+      "outcome": "self",
+      "term": "self",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu2",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_raw_self', 'outcome': 'self', 'type': 'allocation', 'sample': 'allocation', 'factors': 'raw', 'terms': 'debt', 'target': 'self'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_adj_self",
+      "kind": "robustness",
+      "outcome": "self",
+      "term": "self",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu2",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_adj_self', 'outcome': 'self', 'type': 'allocation', 'sample': 'allocation', 'factors': 'adjusted', 'terms': 'debt', 'target': 'self'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_ols_debtr",
+      "kind": "robustness",
+      "outcome": "debtr",
+      "term": "debtr",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "self",
+        "ld",
+        "loanr",
+        "indu2",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_ols_debtr', 'outcome': 'debtr', 'type': 'allocation', 'sample': 'allocation', 'factors': 'ols', 'terms': 'debt', 'target': 'debtr'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_logit_debtr",
+      "kind": "robustness",
+      "outcome": "debtr",
+      "term": "debtr",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "self",
+        "ld",
+        "loanr",
+        "indu2",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_logit_debtr', 'outcome': 'debtr', 'type': 'allocation', 'sample': 'allocation', 'factors': 'logit', 'terms': 'debt', 'target': 'debtr'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_raw_debtr",
+      "kind": "robustness",
+      "outcome": "debtr",
+      "term": "debtr",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "self",
+        "ld",
+        "loanr",
+        "indu2",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_raw_debtr', 'outcome': 'debtr', 'type': 'allocation', 'sample': 'allocation', 'factors': 'raw', 'terms': 'debt', 'target': 'debtr'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_adj_debtr",
+      "kind": "robustness",
+      "outcome": "debtr",
+      "term": "debtr",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "self",
+        "ld",
+        "loanr",
+        "indu2",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_adj_debtr', 'outcome': 'debtr', 'type': 'allocation', 'sample': 'allocation', 'factors': 'adjusted', 'terms': 'debt', 'target': 'debtr'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_ols_ld",
+      "kind": "robustness",
+      "outcome": "ld",
+      "term": "ld",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "self",
+        "debtr",
+        "loanr",
+        "indu2",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_ols_ld', 'outcome': 'ld', 'type': 'allocation', 'sample': 'allocation', 'factors': 'ols', 'terms': 'debt', 'target': 'ld'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_logit_ld",
+      "kind": "robustness",
+      "outcome": "ld",
+      "term": "ld",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "self",
+        "debtr",
+        "loanr",
+        "indu2",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_logit_ld', 'outcome': 'ld', 'type': 'allocation', 'sample': 'allocation', 'factors': 'logit', 'terms': 'debt', 'target': 'ld'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_raw_ld",
+      "kind": "robustness",
+      "outcome": "ld",
+      "term": "ld",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "self",
+        "debtr",
+        "loanr",
+        "indu2",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_raw_ld', 'outcome': 'ld', 'type': 'allocation', 'sample': 'allocation', 'factors': 'raw', 'terms': 'debt', 'target': 'ld'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_ols_loanr",
+      "kind": "robustness",
+      "outcome": "loanr",
+      "term": "loanr",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "self",
+        "debtr",
+        "ld",
+        "indu2",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_ols_loanr', 'outcome': 'loanr', 'type': 'allocation', 'sample': 'allocation', 'factors': 'ols', 'terms': 'debt', 'target': 'loanr'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_logit_loanr",
+      "kind": "robustness",
+      "outcome": "loanr",
+      "term": "loanr",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "self",
+        "debtr",
+        "ld",
+        "indu2",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_logit_loanr', 'outcome': 'loanr', 'type': 'allocation', 'sample': 'allocation', 'factors': 'logit', 'terms': 'debt', 'target': 'loanr'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_raw_loanr",
+      "kind": "robustness",
+      "outcome": "loanr",
+      "term": "loanr",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "self",
+        "debtr",
+        "ld",
+        "indu2",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_raw_loanr', 'outcome': 'loanr', 'type': 'allocation', 'sample': 'allocation', 'factors': 'raw', 'terms': 'debt', 'target': 'loanr'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_ols_indu2",
+      "kind": "robustness",
+      "outcome": "indu2",
+      "term": "indu2",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "self",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_ols_indu2', 'outcome': 'indu2', 'type': 'allocation', 'sample': 'allocation', 'factors': 'ols', 'terms': 'debt', 'target': 'indu2'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_logit_indu2",
+      "kind": "robustness",
+      "outcome": "indu2",
+      "term": "indu2",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "self",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_logit_indu2', 'outcome': 'indu2', 'type': 'allocation', 'sample': 'allocation', 'factors': 'logit', 'terms': 'debt', 'target': 'indu2'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_raw_indu2",
+      "kind": "robustness",
+      "outcome": "indu2",
+      "term": "indu2",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "self",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_raw_indu2', 'outcome': 'indu2', 'type': 'allocation', 'sample': 'allocation', 'factors': 'raw', 'terms': 'debt', 'target': 'indu2'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_adj_indu2",
+      "kind": "robustness",
+      "outcome": "indu2",
+      "term": "indu2",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "self",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu3",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_adj_indu2', 'outcome': 'indu2', 'type': 'allocation', 'sample': 'allocation', 'factors': 'adjusted', 'terms': 'debt', 'target': 'indu2'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_ols_indu3",
+      "kind": "robustness",
+      "outcome": "indu3",
+      "term": "indu3",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "self",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu2",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_ols_indu3', 'outcome': 'indu3', 'type': 'allocation', 'sample': 'allocation', 'factors': 'ols', 'terms': 'debt', 'target': 'indu3'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_logit_indu3",
+      "kind": "robustness",
+      "outcome": "indu3",
+      "term": "indu3",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "self",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu2",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_logit_indu3', 'outcome': 'indu3', 'type': 'allocation', 'sample': 'allocation', 'factors': 'logit', 'terms': 'debt', 'target': 'indu3'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_raw_indu3",
+      "kind": "robustness",
+      "outcome": "indu3",
+      "term": "indu3",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "self",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu2",
+        "wholesale",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_raw_indu3', 'outcome': 'indu3', 'type': 'allocation', 'sample': 'allocation', 'factors': 'raw', 'terms': 'debt', 'target': 'indu3'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_ols_wholesale",
+      "kind": "robustness",
+      "outcome": "wholesale",
+      "term": "wholesale",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "self",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu2",
+        "indu3",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_ols_wholesale', 'outcome': 'wholesale', 'type': 'allocation', 'sample': 'allocation', 'factors': 'ols', 'terms': 'debt', 'target': 'wholesale'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_logit_wholesale",
+      "kind": "robustness",
+      "outcome": "wholesale",
+      "term": "wholesale",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "self",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu2",
+        "indu3",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_logit_wholesale', 'outcome': 'wholesale', 'type': 'allocation', 'sample': 'allocation', 'factors': 'logit', 'terms': 'debt', 'target': 'wholesale'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_raw_wholesale",
+      "kind": "robustness",
+      "outcome": "wholesale",
+      "term": "wholesale",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "self",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu2",
+        "indu3",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_raw_wholesale', 'outcome': 'wholesale', 'type': 'allocation', 'sample': 'allocation', 'factors': 'raw', 'terms': 'debt', 'target': 'wholesale'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_adj_wholesale",
+      "kind": "robustness",
+      "outcome": "wholesale",
+      "term": "wholesale",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "self",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu2",
+        "indu3",
+        "school"
+      ],
+      "rationale": "{'id': 'assign_adj_wholesale', 'outcome': 'wholesale', 'type': 'allocation', 'sample': 'allocation', 'factors': 'adjusted', 'terms': 'debt', 'target': 'wholesale'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_ols_school",
+      "kind": "robustness",
+      "outcome": "school",
+      "term": "school",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "self",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu2",
+        "indu3",
+        "wholesale"
+      ],
+      "rationale": "{'id': 'assign_ols_school', 'outcome': 'school', 'type': 'allocation', 'sample': 'allocation', 'factors': 'ols', 'terms': 'debt', 'target': 'school'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_logit_school",
+      "kind": "robustness",
+      "outcome": "school",
+      "term": "school",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "self",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu2",
+        "indu3",
+        "wholesale"
+      ],
+      "rationale": "{'id': 'assign_logit_school', 'outcome': 'school', 'type': 'allocation', 'sample': 'allocation', 'factors': 'logit', 'terms': 'debt', 'target': 'school'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_raw_school",
+      "kind": "robustness",
+      "outcome": "school",
+      "term": "school",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "self",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu2",
+        "indu3",
+        "wholesale"
+      ],
+      "rationale": "{'id': 'assign_raw_school', 'outcome': 'school', 'type': 'allocation', 'sample': 'allocation', 'factors': 'raw', 'terms': 'debt', 'target': 'school'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    },
+    {
+      "id": "assign_adj_school",
+      "kind": "robustness",
+      "outcome": "school",
+      "term": "school",
+      "controls": [
+        "lngdp",
+        "lnpgdp",
+        "rate",
+        "self",
+        "debtr",
+        "ld",
+        "loanr",
+        "indu2",
+        "indu3",
+        "wholesale"
+      ],
+      "rationale": "{'id': 'assign_adj_school', 'outcome': 'school', 'type': 'allocation', 'sample': 'allocation', 'factors': 'adjusted', 'terms': 'debt', 'target': 'school'}; city clusters for firms, bank clusters for banks, heteroskedasticity-robust for one row per city."
+    }
+  ]
+}

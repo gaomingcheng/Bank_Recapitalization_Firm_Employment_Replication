@@ -1,0 +1,20 @@
+{
+  "input": "English Excel workbooks",
+  "verified_estimates": 124,
+  "verified_result_csv_files": 7,
+  "maximum_absolute_difference_in_verified_model_statistics": 0.0,
+  "figures": {
+    "Fig1": {
+      "png_sha256": "d64f3966fa70ab19ee80124b476f40f710cc7c011db26d772719af8d96d326c2",
+      "matches_reference_preview": true
+    },
+    "Fig2": {
+      "png_sha256": "46d3740b566dbfc98586b002485858c5096fd843c95f8a0cd44e7df992dc61e4",
+      "matches_reference_preview": true
+    },
+    "FigA1": {
+      "png_sha256": "a13313d7dd8a17d9e5d3e76e56a5df003bac6f52125c09e68f797c56423185c2",
+      "matches_reference_preview": true
+    }
+  }
+}
